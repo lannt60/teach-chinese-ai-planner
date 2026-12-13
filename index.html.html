@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teach Chinese with AI｜華語教師智慧備課平台</title>
+<style>
+:root{--navy:#18364f;--blue:#3978a8;--teal:#2d9b8e;--ink:#203244;--muted:#718096;--line:#e4eaf0;--bg:#f4f7fa;--white:#fff;--soft:#edf4f8;--shadow:0 12px 32px #1c355012}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans TC","Microsoft JhengHei",sans-serif}.app{display:flex;min-height:100vh}.sidebar{width:258px;background:#142f45;color:#dbe7ef;padding:25px 16px;position:fixed;inset:0 auto 0 0;overflow:auto}.brand{display:flex;gap:12px;align-items:center;padding:0 10px 25px;border-bottom:1px solid #ffffff20}.logo{width:42px;height:42px;border-radius:13px;background:#2d9b8e;display:grid;place-items:center;color:white;font-size:22px}.brand b{display:block;color:white;font-size:15px}.brand small{color:#a9bdca}.navlabel{font-size:10px;letter-spacing:1.6px;color:#86a0b2;margin:24px 10px 8px}.nav button{width:100%;border:0;background:transparent;color:#c8d7e1;text-align:left;padding:11px 12px;border-radius:10px;display:flex;gap:11px;align-items:center;cursor:pointer;font:inherit;margin:3px 0}.nav button:hover,.nav button.active{background:#ffffff18;color:#fff}.nav .num{margin-left:auto;color:#91a8b8;font-size:11px}.sidefoot{font-size:11px;color:#89a2b3;padding:20px 10px}.main{margin-left:258px;width:calc(100% - 258px);padding:30px clamp(18px,4vw,54px) 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}.eyebrow{color:var(--teal);font-weight:700;font-size:12px;letter-spacing:1px}.top h1{font-size:26px;margin:3px 0 0;color:#17354e}.pill{background:#e5f4f1;color:#247f75;padding:7px 12px;border-radius:30px;font-size:12px;font-weight:700}.welcome{background:linear-gradient(115deg,#183b56,#286b78);border-radius:20px;color:white;padding:28px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:var(--shadow);margin-bottom:24px}.welcome h2{font-size:24px;margin:0 0 5px}.welcome p{margin:0;color:#d6e6ed;max-width:650px}.welcome .orb{font-size:56px;opacity:.9}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:27px}.stat,.panel,.toolcard{background:white;border:1px solid var(--line);border-radius:15px;padding:17px;box-shadow:0 3px 14px #1c355008}.stat strong{font-size:22px;color:#1b4b68;display:block}.stat span{font-size:12px;color:var(--muted)}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin:25px 0 13px}.sectionhead h2{font-size:18px;margin:0}.sectionhead p{font-size:12px;color:var(--muted);margin:2px 0 0}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.toolcard{cursor:pointer;transition:.18s;min-height:154px}.toolcard:hover{transform:translateY(-3px);border-color:#b8d3df;box-shadow:var(--shadow)}.toolicon{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;background:#eaf3f7;font-size:20px;margin-bottom:11px}.toolcard h3{font-size:14px;margin:0 0 5px}.toolcard p{font-size:12px;color:var(--muted);margin:0}.view{display:none}.view.active{display:block}.panel{padding:23px;margin-bottom:17px}.panel h2{font-size:19px;margin:0 0 5px}.sub{color:var(--muted);font-size:13px;margin:0 0 20px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:700;color:#354b5e}input,textarea,select{font:inherit;color:var(--ink);border:1px solid #d9e2e9;border-radius:9px;padding:10px 12px;background:#fff;width:100%;outline:none}input:focus,textarea:focus,select:focus{border-color:#5b9ab0;box-shadow:0 0 0 3px #5b9ab01a}textarea{min-height:86px;resize:vertical}.hint{font-size:11px;color:#8997a4}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:9px;padding:10px 16px;font:700 13px inherit;cursor:pointer}.primary{background:var(--navy);color:#fff}.secondary{background:#eaf1f5;color:#294c63}.teal{background:#e4f4f1;color:#247d73}.output{background:#f7fafc;border:1px solid #dce7ed;border-radius:12px;padding:16px;white-space:pre-wrap;min-height:100px;font-size:13px;line-height:1.8;overflow-wrap:anywhere}.output:empty:before{content:"生成結果會顯示在這裡……";color:#9aa8b3}.resulthead{display:flex;justify-content:space-between;align-items:center;margin:20px 0 9px}.resulthead b{font-size:14px}.resource{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px;border:1px solid var(--line);border-radius:12px;margin:10px 0}.resource p{margin:2px 0 0;color:var(--muted);font-size:12px}.resource a{color:#277b91;font-weight:700;text-decoration:none;white-space:nowrap}.tag{font-size:11px;background:#eef5f8;padding:4px 8px;border-radius:20px;color:#547084}.note{background:#fff8e9;border:1px solid #f1e3c4;color:#795c27;border-radius:10px;padding:12px;font-size:12px;margin:12px 0}.footer{font-size:11px;color:#91a0ad;text-align:center;margin-top:35px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.sidebar{width:66px;padding:15px 8px}.brand{padding:0 4px 18px}.brand .brandtext,.navlabel,.nav button .txt,.nav .num,.sidefoot{display:none}.nav button{justify-content:center;padding:12px 4px;font-size:19px}.main{margin-left:66px;width:calc(100% - 66px);padding:20px 14px}.welcome{padding:22px}.welcome .orb{display:none}.stats{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.top{align-items:flex-start}.top h1{font-size:21px}.resource{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">文</div><div class="brandtext"><b>Teach Chinese with AI</b><small>華語教師智慧備課平台</small></div></div>
+ <div class="navlabel">WORKSPACE</div>
+ <nav class="nav" id="nav">
+  <button class="active" data-view="home"><span>⌂</span><span class="txt">備課總覽</span></button>
+  <div class="navlabel">TEACHING TOOLS</div>
+  <button data-view="vocab"><span>▤</span><span class="txt">生詞簡報提示詞</span><span class="num">01</span></button>
+  <button data-view="grammar"><span>文</span><span class="txt">語法簡報提示詞</span><span class="num">02</span></button>
+  <button data-view="visual"><span>▧</span><span class="txt">生詞圖／影片提示詞</span><span class="num">03</span></button>
+  <button data-view="database"><span>▦</span><span class="txt">教材比對資料庫</span><span class="num">04</span></button>
+  <button data-view="gap"><span>⇄</span><span class="txt">Information Gap 工作單</span><span class="num">05</span></button>
+  <button data-view="listening"><span>♫</span><span class="txt">聽力語流解碼</span><span class="num">06</span></button>
+  <button data-view="hanzi"><span>字</span><span class="txt">漢字部件識字教學</span><span class="num">07</span></button>
+ </nav>
+ <div class="sidefoot">教師備課 × AI 輔助 × 學習者需求<br>Prototype · 單機互動版</div>
+</aside>
+<main class="main">
+<header class="top"><div><div class="eyebrow">TEACHER WORKSPACE / 2026</div><h1 id="pageTitle">備課總覽</h1></div><span class="pill">✦ AI 教學設計工作台</span></header>
+
+<section class="view active" id="home">
+ <div class="welcome"><div><div class="eyebrow" style="color:#8de0d0">WELCOME TO YOUR WORKSPACE</div><h2>讓備課更有系統，讓教學更有方向。</h2><p>整合生詞、語法、視覺媒材、教材分級、課堂互動與聽力／漢字教學，協助你快速產出可再編修的教學素材。</p></div><div class="orb">✧</div></div>
+ <div class="stats"><div class="stat"><strong>07</strong><span>教學輔助工具</span></div><div class="stat"><strong>4 技能＋漢字</strong><span>涵蓋 L2 學習需求</span></div><div class="stat"><strong>可複製</strong><span>輸出提示詞與工作單文字</span></div></div>
+ <div class="sectionhead"><div><h2>教學工具箱</h2><p>選擇工具開始備課</p></div><span class="tag">7 MODULES</span></div>
+ <div class="cards">
+  <article class="toolcard" data-go="vocab"><div class="toolicon">▤</div><h3>01 生詞簡報提示詞生成器</h3><p>依五階段教學流程，產生簡報製作指令。</p></article>
+  <article class="toolcard" data-go="grammar"><div class="toolicon">文</div><h3>02 語法點簡報提示詞生成器</h3><p>整理句型、語意、偏誤與教學步驟。</p></article>
+  <article class="toolcard" data-go="visual"><div class="toolicon">▧</div><h3>03 生詞示意圖／影片生成器</h3><p>把抽象詞義轉換成可視化情境提示詞。</p></article>
+  <article class="toolcard" data-go="database"><div class="toolicon">▦</div><h3>04 教材比對資料庫</h3><p>連結 TBCL、語料庫、詞語表與 TOCFL。</p></article>
+  <article class="toolcard" data-go="gap"><div class="toolicon">⇄</div><h3>05 Information Gap 工作單</h3><p>產生 A／B 資訊差、表格與對話任務。</p></article>
+  <article class="toolcard" data-go="listening"><div class="toolicon">♫</div><h3>06 聽力語流解碼與聽辨</h3><p>從逐字稿生成聽辨、聽寫與分段練習。</p></article>
+  <article class="toolcard" data-go="hanzi"><div class="toolicon">字</div><h3>07 漢字部件拆解與識字教學</h3><p>比較形近字、拆解部件並設計識字活動。</p></article>
+ </div>
+</section>
+
+<section class="view" id="vocab">
+ <div class="panel"><h2>01｜生詞簡報製作提示詞生成器</h2><p class="sub">依照「呈現 → 引導理解 → 操練 → 應用 → 延伸」產生可貼入 LLM 的完整提示詞。</p>
+ <div class="formgrid">
+ <div class="field"><label>目標生詞 *</label><input id="v_word" placeholder="例如：計畫"></div>
+ <div class="field"><label>學習者程度</label><select id="v_level"><option>初級</option><option>中級</option><option>高級</option><option>依 TBCL 指定</option></select></div>
+ <div class="field full"><label>教材例句 *</label><textarea id="v_sentence" placeholder="例如：我計畫下個月去臺灣旅行。"></textarea></div>
+ <div class="field"><label>學生母語／背景（選填）</label><input id="v_l1" placeholder="例如：越南語、英語背景"></div>
+ <div class="field"><label>簡報頁數</label><select id="v_pages"><option>約 3–5 頁</option><option>約 5–8 頁</option><option>約 8–10 頁</option></select></div>
+ <div class="field full"><label>補充教學需求</label><textarea id="v_extra" placeholder="例如：例句簡短、生活化，附教師指導語及口說活動。"></textarea></div></div>
+ <div class="actions"><button class="btn primary" onclick="makeVocab()">✦ 生成生詞簡報提示詞</button><button class="btn secondary" onclick="clearOut('v_out')">清除結果</button></div>
+ <div class="resulthead"><b>生成結果</b><button class="btn teal" onclick="copyOut('v_out')">複製提示詞</button></div><div class="output" id="v_out"></div></div>
+</section>
+
+<section class="view" id="grammar">
+ <div class="panel"><h2>02｜語法點簡報製作提示詞生成器</h2><p class="sub">協助教師從語法意義、結構、語用情境與學習者偏誤規劃教學。</p>
+ <div class="formgrid">
+ <div class="field"><label>目標語法點 *</label><input id="g_point" placeholder="例如：一邊……一邊……"></div><div class="field"><label>學習者程度</label><select id="g_level"><option>初級</option><option>中級</option><option>高級</option></select></div>
+ <div class="field full"><label>教材例句 *</label><textarea id="g_sentence" placeholder="例如：媽媽一邊做飯，一邊聽音樂。"></textarea></div>
+ <div class="field full"><label>已知語法說明／教學重點</label><textarea id="g_explain" placeholder="可填寫語意、句型結構、使用限制或學生常見錯誤。"></textarea></div>
+ <div class="field"><label>簡報頁數</label><select id="g_pages"><option>約 4–6 頁</option><option>約 6–8 頁</option><option>約 8–10 頁</option></select></div><div class="field"><label>教學取向</label><select id="g_focus"><option>溝通情境與任務</option><option>形式與句型操練</option><option>語意辨析與對比</option><option>綜合教學</option></select></div>
+ </div><div class="actions"><button class="btn primary" onclick="makeGrammar()">✦ 生成語法簡報提示詞</button></div>
+ <div class="resulthead"><b>生成結果</b><button class="btn teal" onclick="copyOut('g_out')">複製提示詞</button></div><div class="output" id="g_out"></div></div>
+</section>
+
+<section class="view" id="visual">
+ <div class="panel"><h2>03｜生詞示意表徵圖／影片生成器</h2><p class="sub">將生詞與例句轉換成可交給圖像或影片生成模型的視覺提示詞。本工具產生 prompt，不會直接生成媒體。</p>
+ <div class="formgrid"><div class="field"><label>目標生詞 *</label><input id="m_word" placeholder="例如：想起來"></div><div class="field"><label>媒材類型</label><select id="m_type"><option>靜態教學圖片</option><option>生活情境短影片</option><option>短動畫</option><option>多張連續圖片</option><option>圖片搭配情境對話</option></select></div>
+ <div class="field full"><label>教材例句／目標句 *</label><textarea id="m_sentence" placeholder="例如：那位小姐姓張，我想起來了。"></textarea></div>
+ <div class="field full"><label>希望呈現的語意與情境</label><textarea id="m_meaning" placeholder="例如：人物突然想起某件事，表情從困惑轉為恍然大悟。"></textarea></div>
+ <div class="field"><label>學習者程度</label><select id="m_level"><option>華語初級學習者</option><option>華語中級學習者</option><option>華語高級學習者</option></select></div><div class="field"><label>畫面比例／風格</label><select id="m_style"><option>16:9、明亮簡潔教育插畫</option><option>4:3、教材繪本風格</option><option>9:16、直式短影音</option><option>寫實生活攝影風格</option></select></div></div>
+ <div class="actions"><button class="btn primary" onclick="makeVisual()">✦ 生成視覺提示詞</button></div><div class="resulthead"><b>生成結果</b><button class="btn teal" onclick="copyOut('m_out')">複製提示詞</button></div><div class="output" id="m_out"></div></div>
+</section>
+
+<section class="view" id="database">
+ <div class="panel"><h2>04｜教材比對資料庫與官方資源</h2><p class="sub">以國教院 TBCL 作為教材分級與教學內容查核的重要依據。以下提供官方查詢入口；實際級別仍應依完整詞條、語境與技能指標判斷。</p>
+ <div class="note">使用提醒：TBCL、TOCFL、CEFR 等級並非所有語言項目都能一對一換算。請以官方指引及各技能描述為準，不要只憑單一生詞推定學生整體程度。</div>
+ <div class="resource"><div><b>臺灣華語文語料庫與能力基準整合應用系統（COCT）</b><p>查詢華語語料、字詞、語法及相關整合工具。</p></div><a href="https://coct.naer.edu.tw/" target="_blank" rel="noopener">開啟網站 ↗</a></div>
+ <div class="resource"><div><b>國教院：參考指引、技術報告及字詞表</b><p>下載 TBCL 參考指引、漢字表、詞語表、語法點表等。</p></div><a href="https://bcoct.naer.edu.tw/download/tech_report/" target="_blank" rel="noopener">開啟資料庫 ↗</a></div>
+ <div class="resource"><div><b>華語文能力基準應用參考指引（PDF）</b><p>課程、教材、教學、資源與評量的規劃參考。</p></div><a href="https://coct.naer.edu.tw/file/files/%E8%8F%AF%E8%AA%9E%E6%96%87%E8%83%BD%E5%8A%9B%E5%9F%BA%E6%BA%96%E6%87%89%E7%94%A8%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95%E8%AA%AA%E5%B8%96_202501.pdf" target="_blank" rel="noopener">閱讀指引 ↗</a></div>
+ <div class="resource"><div><b>華語文能力測驗 TOCFL</b><p>查詢測驗級別、能力說明及考試資訊。</p></div><a href="https://tocfl.edu.tw/" target="_blank" rel="noopener">開啟 TOCFL ↗</a></div>
+ <div class="resource"><div><b>臺灣華語教育資源中心 LMIT</b><p>整合華語教材、教學資源及教師專業增能資訊。</p></div><a href="https://lmit.edu.tw/" target="_blank" rel="noopener">開啟中心 ↗</a></div>
+ <div class="sectionhead"><div><h2>快速比對紀錄</h2><p>教師可先記錄待查項目，再前往官方資料庫核對。</p></div></div>
+ <div class="formgrid"><div class="field"><label>待查生詞／語法點</label><input id="db_item" placeholder="例如：計畫"></div><div class="field"><label>教材／來源</label><input id="db_book" placeholder="例如：第 3 課、某某教材"></div><div class="field"><label>查核面向</label><select id="db_kind"><option>詞語等級</option><option>漢字等級</option><option>語法點等級</option><option>聽說讀寫能力指標</option></select></div><div class="field"><label>查核結果／備註</label><input id="db_note" placeholder="自行查核後填寫"></div></div><div class="actions"><button class="btn secondary" onclick="addDb()">新增至本頁紀錄</button></div><div id="db_list"></div></div>
+</section>
+
+<section class="view" id="gap">
+ <div class="panel"><h2>05｜Information Gap 資訊差工作單生成器</h2><p class="sub">設計 A／B 互補資訊，讓學生透過提問、回答與記錄完成共同任務。</p>
+ <div class="formgrid"><div class="field"><label>活動主題 *</label><input id="i_topic" placeholder="例如：臺灣小吃、週末計畫"></div><div class="field"><label>學習者程度</label><select id="i_level"><option>初級</option><option>中級</option><option>高級</option></select></div>
+ <div class="field full"><label>目標句型／必用詞語 *</label><textarea id="i_pattern" placeholder="例如：你最喜歡吃什麼？／我最喜歡……／我們一起去……，怎麼樣？"></textarea></div>
+ <div class="field"><label>資訊組數</label><select id="i_sets"><option>5 組</option><option>4 組</option><option>6 組</option><option>8 組</option></select></div><div class="field"><label>活動形式</label><select id="i_format"><option>A／B 配對問答＋矩陣填空</option><option>班級走動訪問</option><option>解決問題任務</option><option>行程／資訊安排</option></select></div>
+ <div class="field full"><label>其他需求</label><textarea id="i_extra" placeholder="例如：A、B 各有對方缺少的資訊；附教師版答案及口說延伸。"></textarea></div></div>
+ <div class="actions"><button class="btn primary" onclick="makeGap()">✦ 生成資訊差工作單</button></div><div class="resulthead"><b>工作單內容</b><button class="btn teal" onclick="copyOut('i_out')">複製工作單</button></div><div class="output" id="i_out"></div></div>
+</section>
+
+<section class="view" id="listening">
+ <div class="panel"><h2>06｜聽力語流解碼與聽辨練習生成器</h2><p class="sub">針對「認得單字卻聽不出來」的學習困難，將逐字稿轉成分段聽辨與理解任務。</p>
+ <div class="formgrid"><div class="field full"><label>聽力逐字稿／教材對話 *</label><textarea id="l_script" placeholder="例如：你今天下課以後有空嗎？我想去圖書館借書。"></textarea></div>
+ <div class="field"><label>學習者程度</label><select id="l_level"><option>初級</option><option>中級</option><option>高級</option></select></div><div class="field"><label>練習重點</label><select id="l_focus"><option>詞語切分與語流辨識</option><option>聲調與近音辨識</option><option>關鍵詞聽辨</option><option>整體理解與推論</option><option>綜合聽力訓練</option></select></div>
+ <div class="field"><label>題型</label><select id="l_type"><option>關鍵詞填空＋選擇題</option><option>逐句聽寫</option><option>正誤判斷</option><option>排序與配對</option><option>多題型混合</option></select></div><div class="field"><label>題目數量</label><select id="l_count"><option>5 題</option><option>8 題</option><option>10 題</option></select></div></div>
+ <div class="actions"><button class="btn primary" onclick="makeListening()">✦ 生成聽力練習</button></div><div class="resulthead"><b>生成結果</b><button class="btn teal" onclick="copyOut('l_out')">複製練習</button></div><div class="output" id="l_out"></div></div>
+</section>
+
+<section class="view" id="hanzi">
+ <div class="panel"><h2>07｜漢字部件拆解與識字教學生成器</h2><p class="sub">針對形近字混淆、部件記憶困難及字形辨識問題，產生教師可編修的識字教學素材。</p>
+ <div class="formgrid"><div class="field"><label>目標漢字／字群 *</label><input id="h_chars" placeholder="例如：晴、睛、請、清"></div><div class="field"><label>學習者程度</label><select id="h_level"><option>初級</option><option>中級</option><option>高級</option></select></div>
+ <div class="field full"><label>教材詞語或例句</label><textarea id="h_examples" placeholder="例如：晴天、眼睛、請問、清楚。"></textarea></div>
+ <div class="field"><label>教學重點</label><select id="h_focus"><option>部件與字形結構</option><option>形近字辨識</option><option>偏旁與字義聯想</option><option>筆順與書寫</option><option>綜合識字教學</option></select></div><div class="field"><label>希望產出的活動</label><select id="h_activity"><option>分類配對＋辨識測驗</option><option>部件拼字遊戲</option><option>字形記憶策略</option><option>筆順練習單</option><option>綜合活動</option></select></div></div>
+ <div class="actions"><button class="btn primary" onclick="makeHanzi()">✦ 生成漢字教學素材</button></div><div class="resulthead"><b>生成結果</b><button class="btn teal" onclick="copyOut('h_out')">複製素材</button></div><div class="output" id="h_out"></div></div>
+</section>
+<div class="footer">Teach Chinese with AI · 華語教師智慧備課平台 · 教師請依實際教材與學生程度審核 AI 生成內容</div>
+</main></div>
+<script>
+const titles={home:"備課總覽",vocab:"生詞簡報提示詞生成器",grammar:"語法點簡報提示詞生成器",visual:"生詞示意表徵圖／影片生成器",database:"教材比對資料庫",gap:"Information Gap 工作單生成器",listening:"聽力語流解碼與聽辨",hanzi:"漢字部件拆解與識字教學"};
+function show(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.view===id));document.getElementById('pageTitle').textContent=titles[id];window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
+function val(id){return document.getElementById(id).value.trim()}
+function put(id,s){document.getElementById(id).textContent=s}
+function clearOut(id){put(id,'')}
+function copyOut(id){let t=document.getElementById(id).textContent;if(!t){alert('請先生成內容。');return}navigator.clipboard?.writeText(t).then(()=>alert('已複製！')).catch(()=>{let r=document.createRange();r.selectNodeContents(document.getElementById(id));let s=getSelection();s.removeAllRanges();s.addRange(r);alert('請按 Ctrl+C 複製。')})}
+function need(ids){for(let id of ids)if(!val(id)){document.getElementById(id).focus();alert('請先填寫必要欄位。');return false}return true}
+function makeVocab(){if(!need(['v_word','v_sentence']))return;put('v_out',`你是一位專業華語教師與教學簡報設計師，請為 ${val('v_level')}、母語背景為「${val('v_l1')||'多元'}」的 L2 華語學習者，設計目標生詞「${val('v_word')}」的教學簡報。\n教材例句：${val('v_sentence')}\n簡報規模：${val('v_pages')}。\n\n請依五階段教學流程規劃（可依教學需要安排頁數，不必一階段等於一頁）：\n1. 呈現：以圖片、情境或問題引起注意，清楚呈現生詞。\n2. 引導理解：解釋核心詞義、詞性、常見搭配、語用情境；提供簡潔例句與必要的對比例句。\n3. 操練：設計由易到難的辨識、填空、替換及口說練習，附答案。\n4. 應用：設計貼近生活的溝通任務，讓學生使用目標詞完成表達。\n5. 延伸：補充常見搭配、相關詞或文化情境，並安排課後任務。\n\n每個階段請提供：投影片標題、學生可見內容、教師教學指導語、學生任務、預期答案或評量方式。例句請高度聚焦、自然、簡短，符合程度；避免一次加入太多新詞。若建議圖片或影片，只需提供可供生成工具使用的詳細 prompt，不要直接生成媒體。請以繁體中文輸出，版面簡潔、適合課堂投影。\n補充需求：${val('v_extra')||'無'}`)}
+function makeGrammar(){if(!need(['g_point','g_sentence']))return;put('g_out',`你是一位專業華語教師、語言教學設計師。請為${val('g_level')} L2 華語學習者設計語法點「${val('g_point')}」的簡報。\n教材例句：${val('g_sentence')}\n教師補充說明：${val('g_explain')||'請先分析並提出合理的語法說明。'}\n教學取向：${val('g_focus')}；規模：${val('g_pages')}。\n\n請依序分析並設計：\n1. 核心語意與交際功能：用學習者能理解的語言說明。\n2. 句型結構：標示詞序、可替換成分及使用限制。\n3. 使用情境：提供生活化對話與簡短例句。\n4. 學習難點：預測 L2 學習者可能的母語遷移、偏誤及混淆點。\n5. 教學流程：情境呈現、引導歸納、形式操練、意義操練、溝通應用與延伸。\n\n每頁提供標題、學生可見文字、教師指導語、活動步驟、答案或評量指標。例句須自然、精簡且符合程度；必要時比較相似句型，避免過度術語化。請以繁體中文輸出，並附一段可供 AI 圖像／影片工具使用的視覺提示詞（只提供 prompt，不需生成媒體）。`)}
+function makeVisual(){if(!need(['m_word','m_sentence']))return;put('m_out',`請為${val('m_level')}製作「${val('m_word')}」的${val('m_type')}教學素材。\n教材例句：${val('m_sentence')}\n語意與情境：${val('m_meaning')||'請根據例句分析最能呈現詞義的生活情境。'}\n視覺規格：${val('m_style')}。\n\n請先確認畫面能讓學生從人物、物件、動作、表情及前後情境推測詞義。請具體描述：\n1. 場景、人物／物件與其位置。\n2. 人物動作、表情及互動關係。\n3. 必須突顯的視覺焦點，以及如何呈現目標詞義。\n4. 構圖、鏡頭、光線、色彩與背景簡化方式。\n5. 若為影片／動畫，請列出分鏡、動作順序及每段時間。\n6. 教學用途與學生觀察問題。\n\n避免大量文字、字幕、浮水印、複雜背景及可能造成歧義的細節。請輸出一段完整、可直接貼入圖像或影片生成模型的 prompt，並另列負面提示詞。不要直接生成圖片或影片。`)}
+function makeGap(){if(!need(['i_topic','i_pattern']))return;put('i_out',`請設計一份主題為「${val('i_topic')}」的 L2 華語${val('i_level')}程度 Information Gap（資訊差）配對工作單。\n目標句型／詞語：${val('i_pattern')}\n資訊組數：${val('i_sets')}；活動形式：${val('i_format')}。\n補充需求：${val('i_extra')||'無'}。\n\n請產出可列印的完整工作單：\nA. 學習目標、活動規則、分組方式與教師操作說明。\nB. 學生 A 工作單：表格中有部分資訊空缺，並提供可使用的提問句。\nC. 學生 B 工作單：缺漏資訊必須與 A 互補；不可讓任一方單獨完成任務。\nD. 至少依指定組數設計互補資料，資訊分布要平均且答案唯一或可合理判定。\nE. 學生紀錄表：讓學生記錄問答結果並完成共同任務。\nF. 口說延伸：要求學生使用目標句型報告結果或協商決定。\nG. 教師版答案：完整矩陣、參考對話及可能答案。\n\n請使用清楚表格、繁體中文、適合${val('i_level')}學習者的短句。A、B 兩份資料請分開呈現，確保資訊真正互補，並避免直接把答案放在學生版。`)}
+function makeListening(){if(!need(['l_script']))return;put('l_out',`你是一位華語聽力教學專家。請依以下教材逐字稿，為${val('l_level')} L2 華語學習者設計「${val('l_focus')}」練習。\n逐字稿：\n${val('l_script')}\n題型：${val('l_type')}；題數：${val('l_count')}。\n\n請依序提供：\n1. 聽力文本分段：依語意切分短句，標出關鍵詞與可能的詞語邊界困難。\n2. 聽前引導：必要詞彙、情境預測及教師指導語。\n3. 第一遍聽：掌握大意的任務。\n4. 第二遍聽：針對目標設計${val('l_count')}，由易到難的練習。\n5. 聽後檢核：逐句文本、答案與簡短解析。\n6. 教師提醒：指出可能的聽辨難點；若逐字稿無法判斷實際連音、弱讀或語音變化，請標示「需搭配實際音檔確認」，不可自行捏造發音現象。\n\n請提供學生版與教師答案版，題目需能由提供的文本作答。`)}
+function makeHanzi(){if(!need(['h_chars']))return;put('h_out',`你是一位華語識字教學設計師。請為${val('h_level')} L2 學習者設計漢字教學素材。\n目標漢字／字群：${val('h_chars')}\n教材詞語／例句：${val('h_examples')||'請提供適切且常用的詞語例子。'}\n教學重點：${val('h_focus')}；活動：${val('h_activity')}。\n\n請產出：\n1. 每個字的正確字形、部件／偏旁與結構分析；不確定的字源或構形請勿臆測。\n2. 常用詞語及簡短例句，說明字形、字音、字義的連結。\n3. 形近字比較表：指出相同與不同部件、讀音、常見詞義及辨識線索。\n4. 學習者常見混淆與可能偏誤。\n5. 教師教學指導語及記憶策略。\n6. 學生練習：部件配對、字形分類、選字填空及短句應用，附答案。\n7. 可用於投影片或學習單的視覺素材 prompt；若涉及筆順，提醒教師以可靠字典／筆順資料核對。\n\n請使用繁體中文、初學者易懂的說明，避免把部件聯想誤當成嚴格的字源解釋。`)}
+function addDb(){let a=val('db_item'),b=val('db_book');if(!a){alert('請輸入待查項目');return}let d=document.createElement('div');d.className='resource';let x=document.createElement('div');let strong=document.createElement('b');strong.textContent=a+'｜'+(b||'未填教材');let p=document.createElement('p');p.textContent=val('db_kind')+' · '+(val('db_note')||'待查核');x.append(strong,p);d.append(x);document.getElementById('db_list').prepend(d);['db_item','db_book','db_note'].forEach(i=>document.getElementById(i).value='')}
+</script>
+</body></html>
